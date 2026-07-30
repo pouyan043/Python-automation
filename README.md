@@ -13,6 +13,7 @@
 ## This is how to run
 
 cd python-automation  
+python -m venv venv 
 # venv\Scripts\activate     
  pip install -r requirements.txt  
  python main.py                    
